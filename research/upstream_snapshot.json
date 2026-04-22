@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Hackable and optimized Transformers building blocks, supporting a composable construction.",
+    "nameWithOwner": "facebookresearch/xformers",
+    "stargazerCount": 10428,
+    "updatedAt": "2026-04-22T10:11:23Z",
+    "url": "https://github.com/facebookresearch/xformers"
+  },
+  "issues": [
+    {
+      "number": 1392,
+      "title": "NaNs from CUTLASS GQA op",
+      "url": "https://github.com/facebookresearch/xformers/issues/1392"
+    },
+    {
+      "number": 1386,
+      "title": "\u6211\u7684\u7535\u8111\u9700\u8981\u8fd9\u4e2a\u7248\u672cxFormers PyTorch 2.11.0+cu130 Python 3.12.12\u7684whl\u6587\u4ef6\u6709\u54ea\u4f4d\u5927\u4f6c\u7f16\u8bd1\u6210\u529f\u7684\u5417",
+      "url": "https://github.com/facebookresearch/xformers/issues/1386"
+    },
+    {
+      "number": 1378,
+      "title": "xFormers does not support running on device with `torch.distributed.is_available() = False`",
+      "url": "https://github.com/facebookresearch/xformers/issues/1378"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1384,
+      "title": "Update README with long path configuration for Windows",
+      "url": "https://github.com/facebookresearch/xformers/pull/1384"
+    },
+    {
+      "number": 1381,
+      "title": "fix: correct typo occurence to occurrence",
+      "url": "https://github.com/facebookresearch/xformers/pull/1381"
+    },
+    {
+      "number": 1377,
+      "title": "Fix incorrect error message and inconsistent ndim check",
+      "url": "https://github.com/facebookresearch/xformers/pull/1377"
+    }
+  ]
+}
